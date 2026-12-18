@@ -360,8 +360,10 @@ footer {
     line-height: 1.4;
 }
 .race-info span {
-  color: #777777;
-  font-size: 13px;
+    color: #777777;
+    font-size: 12px;
+    display: inline-block;
+    margin-right: 6px;
 }
 
 .race-status {
