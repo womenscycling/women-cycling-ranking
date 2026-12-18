@@ -297,3 +297,99 @@ footer {
         gap: 5px;
     }
 }
+/* CALENDARIO WOMEN'S CYCLING */
+
+.calendar-intro {
+  background: #FCE4EC;
+  padding: 18px;
+  border-radius: 12px;
+  margin: 20px 0;
+}
+
+.calendar-intro span {
+  display: inline-block;
+  margin: 8px 8px 0 0;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.calendar-month {
+  margin: 30px 0;
+}
+
+.calendar-month h3 {
+  color: #C2185B;
+  font-size: 21px;
+  text-transform: uppercase;
+  border-bottom: 2px solid #C2185B;
+  padding-bottom: 12px;
+}
+
+.calendar-race {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  background: #FFFFFF;
+  padding: 16px;
+  margin: 10px 0;
+  border-radius: 10px;
+  border: 1px solid #E5E5E5;
+}
+
+.race-date {
+  color: #C2185B;
+  font-weight: bold;
+  min-width: 55px;
+}
+
+.race-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.race-info strong {
+  color: #202631;
+}
+
+.race-info span {
+  color: #777777;
+  font-size: 13px;
+}
+
+.race-status {
+  font-size: 10px;
+  font-weight: bold;
+  padding: 6px 8px;
+  border-radius: 20px;
+  white-space: nowrap;
+}
+
+.race-status.finished {
+  background: #D1E7DD;
+  color: #198754;
+}
+
+.race-status.upcoming {
+  background: #FCE4EC;
+  color: #C2185B;
+}
+
+.calendar-empty {
+  color: #888888;
+  font-size: 14px;
+  padding: 12px 0;
+}
+
+@media (max-width: 600px) {
+  .calendar-race {
+    gap: 9px;
+    padding: 12px 8px;
+  }
+
+  .race-status {
+    font-size: 9px;
+    padding: 5px;
+  }
+}
