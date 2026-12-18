@@ -62,20 +62,24 @@ function leerCSV(texto) {
 function convertirFecha(valor) {
     if (!valor) return null;
 
-    const partes = valor.trim().split("/");
+    const partes = valor.trim().split(/[/-]/);
 
     if (partes.length === 3) {
-        // Formato de Google Sheets: mes/día/año
+        // Formato año/mes/día
+        if (partes[0].length === 4) {
+            return new Date(
+                Number(partes[0]),
+                Number(partes[1]) - 1,
+                Number(partes[2])
+            );
+        }
+
+        // Formato mes/día/año
         return new Date(
             Number(partes[2]),
             Number(partes[0]) - 1,
             Number(partes[1])
         );
-    }
-
-    if (/^\d{4}-\d{2}-\d{2}$/.test(valor)) {
-        const [anio, mes, dia] = valor.split("-").map(Number);
-        return new Date(anio, mes - 1, dia);
     }
 
     return null;
