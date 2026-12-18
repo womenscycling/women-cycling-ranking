@@ -217,10 +217,9 @@ function mostrarCalendario(carreras) {
             }
 
             const fechaTexto = fecha =>
-                fecha.toLocaleDateString("es-ES", {
-                    day: "2-digit",
-                    month: "short"
-                });
+    fecha.toLocaleDateString("es-ES", {
+        day: "2-digit"
+    });
 
             const rango = carrera.fecha.getTime() ===
                           carrera.fechaFin.getTime()
