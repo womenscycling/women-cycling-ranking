@@ -17,7 +17,21 @@ function updateDate() {
     });
 }
 
+// Registrar la aplicación para móviles
+function registerServiceWorker() {
+    if ("serviceWorker" in navigator) {
+        navigator.serviceWorker.register("./service-worker.js")
+            .then(() => {
+                console.log("Women's Cycling está preparada como app.");
+            })
+            .catch(error => {
+                console.error("Error al activar la app:", error);
+            });
+    }
+}
+
 // Iniciar página
 document.addEventListener("DOMContentLoaded", function () {
     updateDate();
+    registerServiceWorker();
 });
