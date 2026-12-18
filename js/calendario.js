@@ -250,13 +250,12 @@ categoria.textContent = carrera.categoria;
 
 info.appendChild(nombre);
 
-if (carrera.pais) {
-    info.appendChild(pais);
-}
+const detalles = document.createElement("span");
+detalles.textContent = [carrera.pais, carrera.categoria]
+    .filter(Boolean)
+    .join("   ");
 
-if (carrera.categoria) {
-    info.appendChild(categoria);
-}
+info.appendChild(detalles);
 
             const estadoElemento = document.createElement("span");
             estadoElemento.className = "race-status " + estado;
