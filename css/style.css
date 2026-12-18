@@ -326,14 +326,15 @@ footer {
 }
 
 .calendar-race {
-  display: flex;
-  align-items: center;
-  gap: 15px;
-  background: #FFFFFF;
-  padding: 16px;
-  margin: 10px 0;
-  border-radius: 10px;
-  border: 1px solid #E5E5E5;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background: #FFFFFF;
+    padding: 14px 10px;
+    margin: 0;
+    border-radius: 0;
+    border: none;
+    border-bottom: 1px solid #E5E5E5;
 }
 
 .race-date {
