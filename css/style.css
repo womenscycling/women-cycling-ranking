@@ -393,3 +393,29 @@ footer {
     padding: 5px;
   }
 }
+
+/* IDENTIDAD VISUAL DEL CALENDARIO */
+
+body {
+  background: #FFFFFF;
+  color: #202631;
+}
+
+.header {
+  background: #FFFFFF;
+  color: #C2185B;
+  border-bottom: 3px solid #C2185B;
+}
+
+.calendar-month h3 {
+  background: #FCE4EC;
+  padding: 14px;
+  border-radius: 8px;
+  color: #C2185B;
+}
+
+.calendar-empty {
+  background: #F5F6F8;
+  padding: 15px;
+  border-radius: 8px;
+}
