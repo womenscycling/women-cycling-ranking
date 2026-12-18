@@ -241,14 +241,22 @@ function mostrarCalendario(carreras) {
             const nombre = document.createElement("strong");
             nombre.textContent = carrera.nombre;
 
-            const detalles = document.createElement("span");
-            detalles.textContent =
-                [carrera.pais, carrera.categoria]
-                .filter(Boolean)
-                .join(" · ");
+           const pais = document.createElement("span");
+pais.textContent = carrera.pais;
 
-            info.appendChild(nombre);
-            info.appendChild(detalles);
+const categoria = document.createElement("span");
+categoria.className = "race-category";
+categoria.textContent = carrera.categoria;
+
+info.appendChild(nombre);
+
+if (carrera.pais) {
+    info.appendChild(pais);
+}
+
+if (carrera.categoria) {
+    info.appendChild(categoria);
+}
 
             const estadoElemento = document.createElement("span");
             estadoElemento.className = "race-status " + estado;
