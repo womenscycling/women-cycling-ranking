@@ -257,13 +257,8 @@ detalles.textContent = [carrera.pais, carrera.categoria]
 
 info.appendChild(detalles);
 
-            const estadoElemento = document.createElement("span");
-            estadoElemento.className = "race-status " + estado;
-            estadoElemento.textContent = textoEstado;
-
-            tarjeta.appendChild(fecha);
-            tarjeta.appendChild(info);
-            tarjeta.appendChild(estadoElemento);
+           tarjeta.appendChild(fecha);
+tarjeta.appendChild(info);
 
             seccion.appendChild(tarjeta);
         });
