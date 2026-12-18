@@ -354,9 +354,11 @@ footer {
 }
 
 .race-info strong {
-  color: #202631;
+    color: #202631;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.4;
 }
-
 .race-info span {
   color: #777777;
   font-size: 13px;
