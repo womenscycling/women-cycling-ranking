@@ -1,0 +1,299 @@
+/* =================================
+   WOMEN'S CYCLING
+   Diseño principal
+================================= */
+
+:root {
+    --primary: #C2185B;
+    --primary-light: #FCE4EC;
+    --secondary: #751747;
+    --background: #F5F6F8;
+    --white: #FFFFFF;
+    --text: #202631;
+    --muted: #737B87;
+    --border: #E8E9ED;
+    --green: #198754;
+    --red: #DC3545;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--background);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+    width: 92%;
+    max-width: 1250px;
+    margin: auto;
+}
+
+/* CABECERA */
+
+.header {
+    background: var(--white);
+    border-bottom: 1px solid var(--border);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.header-content {
+    min-height: 75px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.logo {
+    font-size: 19px;
+    font-weight: 800;
+    white-space: nowrap;
+    letter-spacing: -0.5px;
+}
+
+.logo span {
+    display: inline-flex;
+    width: 34px;
+    height: 34px;
+    background: var(--primary);
+    color: white;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    margin-right: 7px;
+}
+
+.navigation {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.navigation a {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--muted);
+    padding: 27px 0;
+    border-bottom: 3px solid transparent;
+}
+
+.navigation a:hover,
+.navigation a.active {
+    color: var(--primary);
+    border-bottom-color: var(--primary);
+}
+
+/* TITULO */
+
+.page-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 42px 0 25px;
+}
+
+.eyebrow,
+.section-label {
+    color: var(--primary);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.page-title h1 {
+    font-size: 32px;
+    margin: 5px 0;
+    letter-spacing: -1px;
+}
+
+.page-title p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.date-box {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 12px 18px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+/* SECCIONES */
+
+.section {
+    margin-bottom: 28px;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.section-heading h2 {
+    font-size: 21px;
+    margin-top: 3px;
+}
+
+.view-all {
+    color: var(--primary);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.view-all:hover {
+    color: var(--secondary);
+}
+
+/* TARJETAS Y ESTADOS */
+
+.empty-state {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    padding: 30px;
+    text-align: center;
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* TABLAS */
+
+.table-container {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 650px;
+}
+
+thead {
+    background: #F8F8FA;
+}
+
+th {
+    text-align: left;
+    padding: 15px 18px;
+    color: var(--muted);
+    font-size: 11px;
+    letter-spacing: 0.6px;
+    font-weight: 800;
+}
+
+td {
+    padding: 15px 18px;
+    border-top: 1px solid var(--border);
+    font-size: 13px;
+}
+
+tbody tr:hover {
+    background: #FFF8FA;
+}
+
+.points {
+    text-align: right;
+}
+
+td:last-child {
+    font-weight: 800;
+    color: var(--primary);
+    text-align: right;
+}
+
+.empty-cell {
+    text-align: center;
+    color: var(--muted);
+    padding: 30px;
+}
+
+/* PIE DE PAGINA */
+
+footer {
+    background: var(--white);
+    border-top: 1px solid var(--border);
+    margin-top: 55px;
+}
+
+.footer-content {
+    min-height: 85px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-content p {
+    font-weight: 800;
+    color: var(--primary);
+    font-size: 14px;
+}
+
+.footer-content span {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+/* MOVILES */
+
+@media (max-width: 900px) {
+    .header-content {
+        flex-direction: column;
+        padding-top: 15px;
+        gap: 5px;
+    }
+
+    .navigation {
+        width: 100%;
+        overflow-x: auto;
+        gap: 20px;
+    }
+
+    .navigation a {
+        white-space: nowrap;
+        padding: 12px 0;
+    }
+}
+
+@media (max-width: 600px) {
+    .page-title {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 15px;
+        padding-top: 28px;
+    }
+
+    .page-title h1 {
+        font-size: 26px;
+    }
+
+    .section-heading h2 {
+        font-size: 18px;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        justify-content: center;
+        gap: 5px;
+    }
+}
