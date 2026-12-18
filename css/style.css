@@ -338,9 +338,12 @@ footer {
 }
 
 .race-date {
-  color: #C2185B;
-  font-weight: bold;
-  min-width: 55px;
+    color: #C2185B;
+    font-weight: bold;
+    font-size: 14px;
+    min-width: 85px;
+    text-align: left;
+    white-space: nowrap;
 }
 
 .race-info {
