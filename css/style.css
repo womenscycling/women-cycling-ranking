@@ -450,3 +450,23 @@ body {
     padding: 15px;
     border-radius: 8px;
 }
+
+/* ETIQUETAS DE CATEGORÍAS UCI */
+
+.race-info span {
+    display: inline-block;
+    color: #777777;
+    font-size: 13px;
+}
+
+.race-category {
+    display: inline-block;
+    background: #FCE4EC;
+    color: #C2185B;
+    padding: 5px 9px;
+    border-radius: 6px;
+    font-size: 11px;
+    font-weight: bold;
+    margin-top: 5px;
+    width: fit-content;
+}
