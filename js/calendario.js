@@ -101,6 +101,7 @@ async function cargarCarreras() {
         }
 
         const texto = await respuesta.text();
+        console.log(texto);
         const filas = leerCSV(texto);
 
         if (filas.length < 2) {
